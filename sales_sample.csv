@@ -1,0 +1,261 @@
+order_date,order_id,customer,product,category,region,units,unit_price,revenue
+2026-01-09,SO-20260022,Delta Foods,POS Terminal,Hardware,Cairo,1,3314.68,3049.51
+2026-01-10,SO-20260116,Alexandria Textiles,Training workshop,Services,Delta,4,3039.08,11183.81
+2026-01-12,SO-20260016,Silverline Media,POS Terminal,Hardware,Giza,2,3384.09,6226.73
+2026-01-15,SO-20260005,Modern Schools,Invoice Cloud licence,Software,Cairo,2,2822.76,5193.88
+2026-01-18,SO-20260045,Palm Real Estate,Onboarding package,Services,Giza,5,5431.01,24982.65
+2026-01-25,SO-20260202,Smart Warehouses,Custom integration,Support,Delta,3,7348.57,20282.05
+2026-01-28,SO-20260038,Modern Schools,Onboarding package,Services,Cairo,6,5292.69,29215.65
+2026-02-02,SO-20260187,Modern Schools,Security audit,Services,Cairo,2,9910.2,18829.38
+2026-02-03,SO-20260029,Atlas Engineering,Onboarding package,Services,Alexandria,7,5318.67,35369.16
+2026-02-04,SO-20260070,Tarek & Partners,Invoice Cloud licence,Software,Giza,6,2890.42,16475.39
+2026-02-04,SO-20260157,Palm Real Estate,Priority support plan,Support,Cairo,3,2513.41,7163.22
+2026-02-05,SO-20260130,Palm Real Estate,Analytics Pro licence,Software,Delta,4,4749.23,18047.07
+2026-02-09,SO-20260126,Zamalek Studio,Onboarding package,Services,Alexandria,3,5214.53,14861.41
+2026-02-15,SO-20260107,Tarek & Partners,Data migration,Support,Giza,3,4206.57,11988.72
+2026-02-16,SO-20260021,East Port Trading,Onboarding package,Services,Cairo,5,5085.71,24157.12
+2026-02-16,SO-20260254,East Port Trading,Analytics Pro licence,Software,Alexandria,6,4649.73,26503.46
+2026-02-19,SO-20260066,Mansoura Dairy,Security audit,Services,Cairo,3,10203.15,29078.98
+2026-02-21,SO-20260006,Mansoura Dairy,Invoice Cloud licence,Software,Alexandria,3,3044.32,8676.31
+2026-02-24,SO-20260127,Sunrise Bakeries,Onboarding package,Services,Delta,4,5350.45,20331.71
+2026-02-25,SO-20260233,Mansoura Dairy,Invoice Cloud licence,Software,Cairo,4,2895.2,11001.76
+2026-02-27,SO-20260065,Nubia Crafts,Custom integration,Support,Alexandria,1,7275.48,6911.71
+2026-02-27,SO-20260128,Atlas Engineering,Barcode Scanner,Hardware,Giza,2,906.04,1721.48
+2026-03-02,SO-20260040,Pyramids Pharma,Custom integration,Support,Giza,5,7211.48,38941.99
+2026-03-03,SO-20260228,Sphinx Security,Invoice Cloud licence,Software,Cairo,2,2987.14,6452.22
+2026-03-04,SO-20260064,Green Valley Farms,CRM Suite licence,Software,Cairo,5,6038.4,32607.36
+2026-03-04,SO-20260255,Zamalek Studio,Priority support plan,Support,Alexandria,1,2295.56,2479.2
+2026-03-07,SO-20260136,Cedar Marketing,POS Terminal,Hardware,Cairo,4,3514.55,15182.86
+2026-03-07,SO-20260138,Red Sea Hotels,Training workshop,Services,Cairo,5,3199.54,17277.52
+2026-03-08,SO-20260059,Tarek & Partners,Analytics Pro licence,Software,Giza,3,4677.34,15154.58
+2026-03-12,SO-20260244,Nile Retail Group,POS Terminal,Hardware,Giza,4,3376.45,14586.26
+2026-03-12,SO-20260259,Noor Furniture,CRM Suite licence,Software,Cairo,2,6482.26,14001.68
+2026-03-13,SO-20260134,Silverline Media,Training workshop,Services,Giza,1,3047.11,3290.88
+2026-03-16,SO-20260083,Sunrise Bakeries,Custom integration,Support,Giza,5,7572.42,40891.07
+2026-03-17,SO-20260198,Modern Schools,Onboarding package,Services,Giza,2,4956.52,10706.08
+2026-03-21,SO-20260018,Silverline Media,Custom integration,Support,Delta,2,7272.44,15708.47
+2026-03-21,SO-20260115,Modern Schools,POS Terminal,Hardware,Delta,4,3374.48,14577.75
+2026-03-22,SO-20260149,Nubia Crafts,CRM Suite licence,Software,Giza,4,6452.0,27872.64
+2026-03-28,SO-20260097,Horizon Travel,Analytics Pro licence,Software,Cairo,6,4859.39,31488.85
+2026-03-28,SO-20260124,City Print House,Priority support plan,Support,Giza,5,2311.47,12481.94
+2026-04-01,SO-20260032,Nubia Crafts,POS Terminal,Hardware,Giza,6,3278.69,20065.58
+2026-04-01,SO-20260209,Meridian Labs,Analytics Pro licence,Software,Delta,3,4702.71,14390.29
+2026-04-04,SO-20260011,Sahara Motors,Analytics Pro licence,Software,Giza,2,4887.4,9970.3
+2026-04-04,SO-20260216,Green Valley Farms,Data migration,Support,Alexandria,5,4121.61,21020.21
+2026-04-06,SO-20260076,Palm Real Estate,Analytics Pro licence,Software,Cairo,5,4724.02,24092.5
+2026-04-06,SO-20260137,Sphinx Security,Custom integration,Support,Delta,1,7381.24,7528.86
+2026-04-07,SO-20260062,Sphinx Security,Priority support plan,Support,Cairo,2,2426.81,4950.69
+2026-04-07,SO-20260192,Palm Real Estate,Onboarding package,Services,Giza,5,5334.99,27208.45
+2026-04-08,SO-20260118,Tarek & Partners,Onboarding package,Services,Giza,2,5185.39,10578.2
+2026-04-09,SO-20260013,Nile Retail Group,Priority support plan,Support,Cairo,6,2519.5,15419.34
+2026-04-10,SO-20260201,City Print House,POS Terminal,Hardware,Giza,3,3518.39,10766.27
+2026-04-12,SO-20260096,Giza Clinics,Barcode Scanner,Hardware,Giza,5,936.14,4774.31
+2026-04-12,SO-20260238,Meridian Labs,Analytics Pro licence,Software,Alexandria,6,4813.08,29456.05
+2026-04-13,SO-20260047,Giza Clinics,Custom integration,Support,Delta,6,7718.09,47234.71
+2026-04-13,SO-20260120,Tarek & Partners,Data migration,Support,Delta,2,4133.67,8432.69
+2026-04-13,SO-20260191,Oasis Telecom,Training workshop,Services,Cairo,4,3001.92,12247.83
+2026-04-13,SO-20260208,Palm Real Estate,Barcode Scanner,Hardware,Cairo,2,958.16,1954.65
+2026-04-17,SO-20260214,Atlas Engineering,Analytics Pro licence,Software,Cairo,4,4821.03,19669.8
+2026-04-20,SO-20260224,Sahara Motors,Security audit,Services,Cairo,3,9536.42,29181.45
+2026-04-20,SO-20260235,Zamalek Studio,Security audit,Services,Delta,3,10230.1,31304.11
+2026-04-23,SO-20260203,Meridian Labs,POS Terminal,Hardware,Cairo,6,3357.22,20546.19
+2026-04-24,SO-20260046,East Port Trading,Priority support plan,Support,Cairo,2,2471.59,5042.04
+2026-04-25,SO-20260015,Noor Furniture,Onboarding package,Services,Giza,4,4978.63,20312.81
+2026-04-26,SO-20260256,Nile Retail Group,POS Terminal,Hardware,Giza,3,3300.53,10099.62
+2026-04-27,SO-20260069,Alexandria Textiles,CRM Suite licence,Software,Alexandria,3,6249.46,19123.35
+2026-05-01,SO-20260049,Tarek & Partners,CRM Suite licence,Software,Alexandria,5,5911.76,26011.74
+2026-05-01,SO-20260113,Smart Warehouses,Priority support plan,Support,Giza,5,2509.87,11043.43
+2026-05-01,SO-20260194,Tarek & Partners,Thermal Printer,Hardware,Giza,5,1792.28,7886.03
+2026-05-03,SO-20260008,Nile Retail Group,Custom integration,Support,Cairo,4,7760.48,27316.89
+2026-05-03,SO-20260031,Nubia Crafts,Barcode Scanner,Hardware,Delta,4,949.74,3343.08
+2026-05-03,SO-20260232,Blue Nile Bank,Barcode Scanner,Hardware,Cairo,3,937.26,2474.37
+2026-05-04,SO-20260103,Green Valley Farms,Invoice Cloud licence,Software,Cairo,2,3016.69,5309.37
+2026-05-06,SO-20260036,East Port Trading,Analytics Pro licence,Software,Alexandria,4,4786.25,16847.6
+2026-05-08,SO-20260142,Alexandria Textiles,POS Terminal,Hardware,Alexandria,4,3400.14,11968.49
+2026-05-10,SO-20260010,Horizon Travel,POS Terminal,Hardware,Cairo,2,3557.79,6261.71
+2026-05-13,SO-20260084,Modern Schools,Onboarding package,Services,Giza,2,5130.1,9028.98
+2026-05-13,SO-20260133,Oasis Telecom,Custom integration,Support,Cairo,4,7691.19,27072.99
+2026-05-15,SO-20260111,Palm Real Estate,POS Terminal,Hardware,Giza,1,3458.61,3043.58
+2026-05-15,SO-20260184,Mansoura Dairy,POS Terminal,Hardware,Cairo,6,3303.56,17442.8
+2026-05-18,SO-20260173,Nubia Crafts,Analytics Pro licence,Software,Delta,4,4990.99,17568.28
+2026-05-24,SO-20260218,Smart Warehouses,Security audit,Services,Cairo,6,9798.4,51735.55
+2026-05-24,SO-20260227,Sphinx Security,Thermal Printer,Hardware,Delta,4,1820.83,6409.32
+2026-05-24,SO-20260243,Noor Furniture,CRM Suite licence,Software,Cairo,4,6078.78,21397.31
+2026-05-25,SO-20260074,City Print House,Invoice Cloud licence,Software,Alexandria,2,3019.28,5313.93
+2026-06-01,SO-20260058,Horizon Travel,Data migration,Support,Cairo,2,4044.37,6794.54
+2026-06-01,SO-20260139,Blue Nile Bank,Training workshop,Services,Delta,3,3189.51,8037.57
+2026-06-05,SO-20260090,Blue Nile Bank,Security audit,Services,Giza,4,9756.44,32781.64
+2026-06-06,SO-20260078,Mansoura Dairy,Thermal Printer,Hardware,Giza,4,1730.68,5815.08
+2026-06-06,SO-20260148,Cairo Logistics,CRM Suite licence,Software,Cairo,4,6229.67,20931.69
+2026-06-09,SO-20260098,Alexandria Textiles,POS Terminal,Hardware,Alexandria,6,3281.23,16537.4
+2026-06-11,SO-20260245,Alexandria Textiles,Custom integration,Support,Cairo,5,7140.61,29990.56
+2026-06-13,SO-20260251,East Port Trading,Thermal Printer,Hardware,Giza,2,1669.95,2805.52
+2026-06-17,SO-20260037,Palm Real Estate,Barcode Scanner,Hardware,Cairo,3,995.79,2509.39
+2026-06-17,SO-20260141,Blue Nile Bank,POS Terminal,Hardware,Giza,4,3472.57,11667.84
+2026-06-17,SO-20260186,Modern Schools,CRM Suite licence,Software,Giza,6,6133.61,30913.39
+2026-06-19,SO-20260172,Horizon Travel,Analytics Pro licence,Software,Cairo,5,4696.87,19726.85
+2026-06-20,SO-20260020,East Port Trading,Barcode Scanner,Hardware,Delta,5,951.91,3998.02
+2026-06-20,SO-20260095,Zamalek Studio,Analytics Pro licence,Software,Cairo,4,4922.78,16540.54
+2026-06-20,SO-20260153,Zamalek Studio,Data migration,Support,Giza,2,4108.26,6901.88
+2026-06-20,SO-20260229,Noor Furniture,POS Terminal,Hardware,Cairo,5,3459.49,14529.86
+2026-06-20,SO-20260260,Nubia Crafts,POS Terminal,Hardware,Delta,7,3518.73,20690.13
+2026-06-21,SO-20260077,Modern Schools,Data migration,Support,Cairo,5,4393.8,18453.96
+2026-06-22,SO-20260086,City Print House,POS Terminal,Hardware,Cairo,3,3535.16,8908.6
+2026-06-22,SO-20260222,Horizon Travel,Invoice Cloud licence,Software,Alexandria,5,2851.81,11977.6
+2026-06-23,SO-20260247,East Port Trading,Data migration,Support,Delta,4,4153.84,13956.9
+2026-06-25,SO-20260091,Pyramids Pharma,Training workshop,Services,Giza,4,3034.94,10197.4
+2026-06-26,SO-20260034,Noor Furniture,Training workshop,Services,Cairo,5,3007.09,12629.78
+2026-06-28,SO-20260053,Tarek & Partners,Priority support plan,Support,Cairo,3,2313.88,5830.98
+2026-07-02,SO-20260125,Sphinx Security,CRM Suite licence,Software,Alexandria,4,6399.28,20477.7
+2026-07-02,SO-20260258,Zamalek Studio,Training workshop,Services,Alexandria,5,3115.28,12461.12
+2026-07-03,SO-20260105,Atlas Engineering,POS Terminal,Hardware,Cairo,3,3364.51,8074.82
+2026-07-04,SO-20260231,Modern Schools,CRM Suite licence,Software,Giza,5,6242.68,24970.72
+2026-07-05,SO-20260057,Tarek & Partners,POS Terminal,Hardware,Cairo,7,3542.81,19839.74
+2026-07-06,SO-20260165,Blue Nile Bank,Onboarding package,Services,Delta,3,5217.21,12521.3
+2026-07-08,SO-20260121,Mansoura Dairy,POS Terminal,Hardware,Alexandria,4,3501.42,11204.54
+2026-07-09,SO-20260205,Giza Clinics,CRM Suite licence,Software,Alexandria,5,6366.34,25465.36
+2026-07-09,SO-20260253,Atlas Engineering,Training workshop,Services,Delta,3,3251.72,7804.13
+2026-07-10,SO-20260092,Giza Clinics,Priority support plan,Support,Cairo,3,2429.99,5831.98
+2026-07-10,SO-20260213,Modern Schools,Barcode Scanner,Hardware,Cairo,4,960.01,3072.03
+2026-07-10,SO-20260242,Giza Clinics,Invoice Cloud licence,Software,Cairo,2,3017.49,4827.98
+2026-07-10,SO-20260252,East Port Trading,Onboarding package,Services,Cairo,5,5249.18,20996.72
+2026-07-12,SO-20260026,City Print House,Training workshop,Services,Alexandria,4,3224.06,10316.99
+2026-07-12,SO-20260123,Sunrise Bakeries,Barcode Scanner,Hardware,Alexandria,4,985.61,3153.95
+2026-07-13,SO-20260061,Zamalek Studio,Onboarding package,Services,Giza,5,5219.86,20879.44
+2026-07-13,SO-20260156,Modern Schools,Onboarding package,Services,Giza,4,5330.98,17059.14
+2026-07-14,SO-20260054,Nubia Crafts,Thermal Printer,Hardware,Cairo,3,1750.56,4201.34
+2026-07-15,SO-20260212,Delta Foods,POS Terminal,Hardware,Cairo,4,3539.27,11325.66
+2026-07-18,SO-20260001,Sahara Motors,Priority support plan,Support,Alexandria,4,2485.21,7952.67
+2026-07-20,SO-20260002,Modern Schools,Priority support plan,Support,Cairo,2,2302.59,3684.14
+2026-07-21,SO-20260215,Green Valley Farms,Training workshop,Services,Alexandria,6,3219.09,15451.63
+2026-07-21,SO-20260257,Zamalek Studio,CRM Suite licence,Software,Cairo,5,6359.38,25437.52
+2026-07-23,SO-20260042,Horizon Travel,Analytics Pro licence,Software,Giza,3,4668.7,11204.88
+2026-07-24,SO-20260180,Cairo Logistics,Invoice Cloud licence,Software,Delta,3,2986.57,7167.77
+2026-07-25,SO-20260067,Palm Real Estate,POS Terminal,Hardware,Cairo,7,3502.97,19616.63
+2026-07-25,SO-20260080,Pyramids Pharma,CRM Suite licence,Software,Cairo,4,6122.92,19593.34
+2026-07-25,SO-20260185,Mansoura Dairy,Onboarding package,Services,Cairo,6,5211.28,25014.14
+2026-07-27,SO-20260101,Cairo Logistics,Training workshop,Services,Cairo,5,3150.25,12601.0
+2026-07-27,SO-20260236,Sphinx Security,Custom integration,Support,Delta,3,7160.24,17184.58
+2026-07-27,SO-20260240,Zamalek Studio,Security audit,Services,Cairo,3,9555.48,22933.15
+2026-08-01,SO-20260071,Giza Clinics,Onboarding package,Services,Cairo,5,5152.14,22154.2
+2026-08-01,SO-20260174,Alexandria Textiles,Data migration,Support,Giza,3,4199.96,10835.9
+2026-08-03,SO-20260146,Zamalek Studio,Onboarding package,Services,Delta,3,5077.47,13099.87
+2026-08-03,SO-20260160,Pyramids Pharma,Analytics Pro licence,Software,Giza,3,4940.33,12746.05
+2026-08-04,SO-20260089,Giza Clinics,Analytics Pro licence,Software,Cairo,3,4973.34,12831.22
+2026-08-05,SO-20260023,City Print House,Analytics Pro licence,Software,Giza,5,4718.86,20291.1
+2026-08-05,SO-20260162,Delta Foods,POS Terminal,Hardware,Cairo,4,3429.07,11796.0
+2026-08-05,SO-20260199,Red Sea Hotels,Thermal Printer,Hardware,Delta,3,1741.55,4493.2
+2026-08-06,SO-20260052,Oasis Telecom,Thermal Printer,Hardware,Cairo,1,1810.13,1556.71
+2026-08-06,SO-20260151,Cairo Logistics,POS Terminal,Hardware,Alexandria,5,3546.78,15251.15
+2026-08-08,SO-20260241,Mansoura Dairy,Invoice Cloud licence,Software,Giza,4,2835.28,9753.36
+2026-08-09,SO-20260140,Smart Warehouses,POS Terminal,Hardware,Cairo,3,3346.36,8633.61
+2026-08-10,SO-20260085,Cedar Marketing,Security audit,Services,Giza,4,10067.04,34630.62
+2026-08-10,SO-20260099,Red Sea Hotels,Thermal Printer,Hardware,Cairo,4,1737.34,5976.45
+2026-08-10,SO-20260104,Mansoura Dairy,Barcode Scanner,Hardware,Alexandria,5,923.52,3971.14
+2026-08-11,SO-20260109,Nubia Crafts,Analytics Pro licence,Software,Cairo,4,4600.66,15826.27
+2026-08-14,SO-20260019,City Print House,Analytics Pro licence,Software,Giza,5,4682.49,20134.71
+2026-08-15,SO-20260030,Tarek & Partners,Barcode Scanner,Hardware,Giza,4,953.92,3281.48
+2026-08-17,SO-20260155,Modern Schools,Thermal Printer,Hardware,Giza,4,1821.27,6265.17
+2026-08-18,SO-20260181,Sunrise Bakeries,Onboarding package,Services,Alexandria,4,4968.07,17090.16
+2026-08-19,SO-20260246,Silverline Media,Custom integration,Support,Cairo,2,7447.58,12809.84
+2026-08-22,SO-20260237,Tarek & Partners,Analytics Pro licence,Software,Cairo,2,4708.8,8099.14
+2026-08-24,SO-20260206,Alexandria Textiles,POS Terminal,Hardware,Giza,3,3373.58,8703.84
+2026-08-26,SO-20260088,Mansoura Dairy,Training workshop,Services,Alexandria,3,3090.19,7972.69
+2026-08-26,SO-20260106,Cedar Marketing,POS Terminal,Hardware,Cairo,5,3282.63,14115.31
+2026-08-26,SO-20260225,Nubia Crafts,Custom integration,Support,Giza,6,7439.48,38387.72
+2026-08-28,SO-20260017,Nubia Crafts,POS Terminal,Hardware,Alexandria,3,3307.65,8533.74
+2026-08-28,SO-20260060,Sahara Motors,Thermal Printer,Hardware,Giza,6,1706.35,8804.77
+2026-08-28,SO-20260178,Delta Foods,Onboarding package,Services,Giza,4,5199.46,17886.14
+2026-09-06,SO-20260193,Green Valley Farms,Priority support plan,Support,Cairo,5,2297.47,11717.1
+2026-09-07,SO-20260094,Cairo Logistics,Data migration,Support,Cairo,5,4006.59,20433.61
+2026-09-07,SO-20260195,Giza Clinics,Invoice Cloud licence,Software,Alexandria,4,3026.62,12348.61
+2026-09-07,SO-20260217,Oasis Telecom,Priority support plan,Support,Cairo,5,2397.76,12228.58
+2026-09-07,SO-20260249,Sunrise Bakeries,Onboarding package,Services,Delta,3,5311.55,16253.34
+2026-09-08,SO-20260177,Green Valley Farms,Security audit,Services,Cairo,3,10011.79,30636.08
+2026-09-12,SO-20260041,Alexandria Textiles,Custom integration,Support,Cairo,4,7481.36,30523.95
+2026-09-12,SO-20260175,Sphinx Security,Invoice Cloud licence,Software,Giza,4,2839.52,11585.24
+2026-09-13,SO-20260210,Giza Clinics,Onboarding package,Services,Giza,5,5436.42,27725.74
+2026-09-16,SO-20260051,Oasis Telecom,Onboarding package,Services,Alexandria,3,5168.5,15815.61
+2026-09-18,SO-20260082,Delta Foods,Onboarding package,Services,Delta,5,5334.81,27207.53
+2026-09-19,SO-20260039,Sphinx Security,Analytics Pro licence,Software,Cairo,5,4571.87,23316.54
+2026-09-19,SO-20260093,Silverline Media,Security audit,Services,Giza,5,9544.65,48677.72
+2026-09-26,SO-20260169,Tarek & Partners,Invoice Cloud licence,Software,Delta,5,2788.57,14221.71
+2026-09-27,SO-20260004,Sahara Motors,Thermal Printer,Hardware,Cairo,3,1672.92,5119.14
+2026-10-04,SO-20260196,Red Sea Hotels,Analytics Pro licence,Software,Cairo,5,4714.6,26401.76
+2026-10-05,SO-20260144,Green Valley Farms,CRM Suite licence,Software,Cairo,1,6247.42,6997.11
+2026-10-06,SO-20260150,Alexandria Textiles,CRM Suite licence,Software,Giza,1,6180.17,6921.79
+2026-10-11,SO-20260007,Pyramids Pharma,Training workshop,Services,Cairo,4,3119.57,13975.67
+2026-10-11,SO-20260027,Sunrise Bakeries,POS Terminal,Hardware,Alexandria,3,3526.17,11847.93
+2026-10-11,SO-20260033,Smart Warehouses,Security audit,Services,Cairo,1,9630.42,10786.07
+2026-10-11,SO-20260135,Alexandria Textiles,Barcode Scanner,Hardware,Giza,4,961.56,4307.79
+2026-10-13,SO-20260239,Horizon Travel,Invoice Cloud licence,Software,Delta,2,2987.75,6692.56
+2026-10-17,SO-20260219,Zamalek Studio,Training workshop,Services,Cairo,8,3198.53,28658.83
+2026-10-17,SO-20260248,Smart Warehouses,Custom integration,Support,Giza,4,7236.1,32417.73
+2026-10-18,SO-20260207,Zamalek Studio,Invoice Cloud licence,Software,Delta,7,2789.9,21872.82
+2026-10-19,SO-20260179,Nubia Crafts,Barcode Scanner,Hardware,Alexandria,5,960.29,5377.62
+2026-10-20,SO-20260068,Alexandria Textiles,Thermal Printer,Hardware,Cairo,4,1762.03,7893.89
+2026-10-21,SO-20260110,Palm Real Estate,POS Terminal,Hardware,Delta,1,3472.15,3888.81
+2026-10-23,SO-20260102,Noor Furniture,Invoice Cloud licence,Software,Giza,5,3010.7,16859.92
+2026-10-23,SO-20260112,Horizon Travel,Onboarding package,Services,Delta,8,4964.05,44477.89
+2026-10-25,SO-20260079,Blue Nile Bank,POS Terminal,Hardware,Giza,4,3266.74,14635.0
+2026-10-26,SO-20260063,Sahara Motors,POS Terminal,Hardware,Alexandria,5,3532.82,19783.79
+2026-10-26,SO-20260114,East Port Trading,Analytics Pro licence,Software,Cairo,1,5003.31,5603.71
+2026-10-26,SO-20260122,Blue Nile Bank,Custom integration,Support,Cairo,5,7618.16,42661.7
+2026-10-26,SO-20260152,Nubia Crafts,CRM Suite licence,Software,Giza,5,6484.78,36314.77
+2026-10-28,SO-20260132,Noor Furniture,Custom integration,Support,Giza,2,7724.59,17303.08
+2026-11-02,SO-20260221,Blue Nile Bank,POS Terminal,Hardware,Giza,2,3465.9,8179.52
+2026-11-03,SO-20260100,Oasis Telecom,Thermal Printer,Hardware,Alexandria,1,1738.1,2050.96
+2026-11-04,SO-20260168,Alexandria Textiles,Security audit,Services,Cairo,8,9502.54,89703.98
+2026-11-04,SO-20260204,Red Sea Hotels,POS Terminal,Hardware,Cairo,6,3250.44,23013.12
+2026-11-06,SO-20260170,Smart Warehouses,Security audit,Services,Cairo,2,9581.3,22611.87
+2026-11-06,SO-20260183,Cedar Marketing,POS Terminal,Hardware,Giza,4,3454.06,16303.16
+2026-11-11,SO-20260197,Nubia Crafts,Invoice Cloud licence,Software,Giza,6,2842.65,20125.96
+2026-11-12,SO-20260048,Giza Clinics,Thermal Printer,Hardware,Giza,4,1669.0,7877.68
+2026-11-13,SO-20260075,Sunrise Bakeries,CRM Suite licence,Software,Cairo,3,6119.32,21662.39
+2026-11-13,SO-20260119,Sphinx Security,CRM Suite licence,Software,Giza,4,6229.91,29405.18
+2026-11-14,SO-20260188,Giza Clinics,Barcode Scanner,Hardware,Cairo,1,991.08,1169.47
+2026-11-15,SO-20260230,East Port Trading,CRM Suite licence,Software,Cairo,6,5956.41,42171.38
+2026-11-16,SO-20260234,Oasis Telecom,Analytics Pro licence,Software,Giza,5,4728.67,27899.15
+2026-11-17,SO-20260220,Alexandria Textiles,Training workshop,Services,Delta,1,3094.02,3650.94
+2026-11-18,SO-20260200,Atlas Engineering,Security audit,Services,Delta,4,9707.2,45817.98
+2026-11-19,SO-20260028,Red Sea Hotels,Analytics Pro licence,Software,Cairo,1,4877.89,5755.91
+2026-11-19,SO-20260223,Modern Schools,Custom integration,Support,Cairo,4,7680.19,36250.5
+2026-11-20,SO-20260147,Giza Clinics,CRM Suite licence,Software,Alexandria,4,6314.74,29805.57
+2026-11-21,SO-20260131,Modern Schools,Barcode Scanner,Hardware,Cairo,6,947.65,6709.36
+2026-11-23,SO-20260003,City Print House,Onboarding package,Services,Giza,3,5175.56,18321.48
+2026-11-23,SO-20260073,Sahara Motors,Priority support plan,Support,Giza,8,2416.72,22813.84
+2026-11-23,SO-20260164,Sphinx Security,Data migration,Support,Cairo,6,4072.11,28830.54
+2026-11-23,SO-20260167,Sunrise Bakeries,Data migration,Support,Cairo,2,4317.15,10188.47
+2026-11-24,SO-20260182,Cedar Marketing,Thermal Printer,Hardware,Cairo,2,1708.83,4032.84
+2026-12-01,SO-20260025,Alexandria Textiles,Onboarding package,Services,Cairo,5,5101.75,32651.2
+2026-12-01,SO-20260161,Sunrise Bakeries,Invoice Cloud licence,Software,Giza,4,2804.88,14360.99
+2026-12-04,SO-20260250,Palm Real Estate,Priority support plan,Support,Alexandria,6,2445.56,18781.9
+2026-12-05,SO-20260226,Pyramids Pharma,Analytics Pro licence,Software,Cairo,6,4902.37,37650.2
+2026-12-07,SO-20260035,Green Valley Farms,CRM Suite licence,Software,Delta,1,6416.21,8212.75
+2026-12-10,SO-20260129,Smart Warehouses,Invoice Cloud licence,Software,Cairo,3,3044.21,11689.77
+2026-12-10,SO-20260163,Zamalek Studio,Invoice Cloud licence,Software,Cairo,6,2980.2,22887.94
+2026-12-11,SO-20260087,Mansoura Dairy,Analytics Pro licence,Software,Cairo,6,4789.25,36781.44
+2026-12-12,SO-20260145,Blue Nile Bank,Invoice Cloud licence,Software,Giza,6,2966.64,22783.8
+2026-12-15,SO-20260056,East Port Trading,POS Terminal,Hardware,Cairo,3,3555.33,13652.47
+2026-12-15,SO-20260171,Cedar Marketing,Data migration,Support,Giza,8,3992.93,40887.6
+2026-12-16,SO-20260009,Sahara Motors,POS Terminal,Hardware,Alexandria,4,3422.52,17523.3
+2026-12-16,SO-20260050,Green Valley Farms,CRM Suite licence,Software,Alexandria,3,6210.25,23847.36
+2026-12-17,SO-20260043,Zamalek Studio,Onboarding package,Services,Cairo,4,5351.8,27401.22
+2026-12-17,SO-20260055,Pyramids Pharma,Data migration,Support,Cairo,1,4041.21,5172.75
+2026-12-17,SO-20260143,Delta Foods,Custom integration,Support,Alexandria,3,7550.53,28994.04
+2026-12-18,SO-20260081,Pyramids Pharma,Thermal Printer,Hardware,Giza,3,1810.62,6952.78
+2026-12-18,SO-20260158,Blue Nile Bank,Invoice Cloud licence,Software,Cairo,8,2869.7,29385.73
+2026-12-19,SO-20260024,Zamalek Studio,Analytics Pro licence,Software,Alexandria,6,4568.59,35086.77
+2026-12-19,SO-20260190,Sphinx Security,Data migration,Support,Delta,6,4064.46,31215.05
+2026-12-20,SO-20260014,Mansoura Dairy,Security audit,Services,Cairo,4,9408.33,48170.65
+2026-12-20,SO-20260072,Nile Retail Group,CRM Suite licence,Software,Delta,5,6207.79,39729.86
+2026-12-20,SO-20260189,City Print House,CRM Suite licence,Software,Giza,6,6506.74,49971.76
+2026-12-21,SO-20260108,Cedar Marketing,Priority support plan,Support,Cairo,5,2381.46,15241.34
+2026-12-21,SO-20260166,Modern Schools,Analytics Pro licence,Software,Delta,2,4908.37,12565.43
+2026-12-23,SO-20260154,Oasis Telecom,POS Terminal,Hardware,Delta,4,3377.55,17293.06
+2026-12-24,SO-20260044,Sahara Motors,POS Terminal,Hardware,Delta,3,3383.17,12991.37
+2026-12-24,SO-20260176,Horizon Travel,Custom integration,Support,Cairo,4,7255.44,37147.85
+2026-12-25,SO-20260012,Pyramids Pharma,Analytics Pro licence,Software,Giza,5,4868.98,31161.47
+2026-12-25,SO-20260117,Pyramids Pharma,Barcode Scanner,Hardware,Cairo,1,905.96,1159.63
+2026-12-25,SO-20260211,Cairo Logistics,Analytics Pro licence,Software,Cairo,6,4854.15,37279.87
+2026-12-28,SO-20260159,Noor Furniture,Security audit,Services,Alexandria,6,10099.15,77561.47
