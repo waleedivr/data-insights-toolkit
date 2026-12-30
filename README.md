@@ -2,6 +2,8 @@
 
 Turn a CSV of transactions into a business report you can act on: summary statistics, monthly trends, best and worst performers, customer concentration, charts and a Markdown report — in one command.
 
+[![tests](https://github.com/waleedivr/data-insights-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/waleedivr/data-insights-toolkit/actions/workflows/tests.yml)
+
 Built for the questions a business owner actually asks: *Is revenue growing? Which product carries the month? Which customer are we too dependent on? Where is the money leaking?*
 
 ![Monthly revenue](chart-monthly-trend.png)
@@ -141,6 +143,10 @@ What is covered:
 The chart tests skip themselves when matplotlib is not installed, so the suite is
 green on a bare Python 3.8+ checkout.
 
+GitHub Actions runs the same suite on Python 3.10, 3.12 and 3.13 for every push and
+pull request, then runs the sample report end to end and checks the report and both
+charts were written (`.github/workflows/tests.yml`).
+
 ---
 
 ## Requirements
@@ -161,6 +167,7 @@ data-insights-toolkit/
 ├── sales_sample.csv         # 260 demo orders across 2026
 ├── example-report.md        # a real report generated from the sample data
 ├── tests/test_analyze.py    # 57 unit and end-to-end tests (stdlib unittest)
+├── .github/workflows/tests.yml  # CI: tests + a real end-to-end run on every push
 ├── chart-monthly-trend.png  # chart written by analyze.py
 ├── chart-top-groups.png     # chart written by analyze.py
 ├── requirements.txt
