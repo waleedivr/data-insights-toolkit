@@ -101,7 +101,45 @@ python3 analyze.py orders.csv \
 | `--quantity-col` | auto | Column holding units, if you have one |
 | `--no-charts` | off | Skip the PNG charts (report still works) |
 
-Numbers are parsed leniently: `1,250.50`, `EGP 3200`, `(400)` for negatives and `12.5%`-style strings all work.
+Numbers are parsed leniently: `1,250.50`, `EGP 3200`, `(400)` for negatives, `12.5%`-style strings and European `1.234,56` all work.
+
+---
+
+## Tests
+
+The suite uses the standard library `unittest` module, so it needs nothing beyond
+Python itself. Run it from the repository root:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+```text
+test_charts_are_embedded_only_when_generated (test_analyze.ReportTests) ... ok
+test_monthly_totals_are_sorted_and_summed (test_analyze.AggregateTests) ... ok
+test_runs_on_the_bundled_sample (test_analyze.EndToEndTests) ... ok
+...
+----------------------------------------------------------------------
+Ran 57 tests in 0.45s
+
+OK
+```
+
+What is covered:
+
+| Area | Tests |
+| --- | --- |
+| `clean_number()` | thousands separators, currency prefixes, `(400)` negatives, percent strings, European `1.234,56`, blanks and junk |
+| `parse_date()` | ISO, slashes, day-first dates, timestamps with `Z`, invalid values |
+| `read_csv()` | delimiter sniffing, BOM headers, blank lines, missing file, header without rows |
+| Column detection | hint names, value fallback, date detection from values, explicit overrides, missing columns |
+| Aggregation | monthly totals, group ranking, customer ranking, trend slope |
+| Report | every section, totals, date span, weakest performers, chart embedding |
+| End to end | the bundled sample CSV through `main()`, column flags, `--top` validation |
+| Charts | both PNGs written (skipped automatically when matplotlib is missing) |
+
+The chart tests skip themselves when matplotlib is not installed, so the suite is
+green on a bare Python 3.8+ checkout.
 
 ---
 
@@ -122,6 +160,7 @@ data-insights-toolkit/
 ├── generate_sample_data.py  # rebuilds sales_sample.csv (seeded, reproducible)
 ├── sales_sample.csv         # 260 demo orders across 2026
 ├── example-report.md        # a real report generated from the sample data
+├── tests/test_analyze.py    # 57 unit and end-to-end tests (stdlib unittest)
 ├── chart-monthly-trend.png  # chart written by analyze.py
 ├── chart-top-groups.png     # chart written by analyze.py
 ├── requirements.txt
