@@ -48,7 +48,7 @@ NUMBER = "number"
 # Data loading
 # --------------------------------------------------------------------------- #
 def clean_number(raw: str) -> Optional[float]:
-    """Parse '1,250.50', 'EGP 3200', '(400)' and similar into a float."""
+    """Parse '1,250.50', 'EGP 3200', '(400)', '1.234,56' and similar into a float."""
     if raw is None:
         return None
 
@@ -63,7 +63,12 @@ def clean_number(raw: str) -> Optional[float]:
 
     # Treat the last separator as the decimal mark when both appear.
     if "," in text and "." in text:
-        text = text.replace(",", "")
+        if text.rfind(",") > text.rfind("."):
+            # 1.234,56 (comma is the decimal mark, dots group thousands)
+            text = text.replace(".", "").replace(",", ".")
+        else:
+            # 1,234.56 (dot is the decimal mark, commas group thousands)
+            text = text.replace(",", "")
     elif "," in text and text.count(",") == 1 and len(text.split(",")[-1]) <= 2:
         text = text.replace(",", ".")
     else:
